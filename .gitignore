@@ -1,0 +1,13 @@
+token.txt
+guild.txt
+stats/*
+!stats/example_*
+*.service
+!example-*.service
+server-files/*
+!server-files/README.md
+venv/
+__pycache__/
+
+.claude
+CLAUDE.md
