@@ -1,0 +1,16 @@
+[Unit]
+Description=Terraria Server
+After=network.target
+
+[Service]
+Type=simple
+User=<Your user>
+WorkingDirectory=<Path to this directory>
+ExecStart=<Path to this directory>/venv/bin/python3 <Path to this directory>/server.py
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

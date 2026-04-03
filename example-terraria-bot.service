@@ -1,0 +1,17 @@
+[Unit]
+Description=Terraria Discord Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=<Your user>
+WorkingDirectory=<Path to this directory>
+ExecStart=<Path to this directory>/venv/bin/python3 <Path to this directory>/server_bot.py
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
